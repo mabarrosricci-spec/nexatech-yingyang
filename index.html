@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Página Inicial - NexaTech</title>
+    <!-- Link para o arquivo CSS externo -->
+    <link rel="stylesheet" href="index.css">
+</head>
+<body>
+
+    <!-- Cabeçalho idêntico -->
+    <header class="topo">
+        <div class="logo">
+            <a href="index.html">
+                <img src="logo-nexatech.png" alt="Logotipo oficial da NexaTech">
+            </a>
+        </div>
+
+        <div class="centro-topo">
+            <form class="busca" action="produtos.html">
+                <input type="text" placeholder="buscar" aria-label="Buscar produtos">
+                <button type="submit" aria-label="Pesquisar">🔍</button>
+            </form>
+
+            <nav class="menu">
+                <ul class="horizontal">
+                    <li><a href="index.html" class="ativo">Página inicial</a></li>
+                    <li><a href="sobre.html">Quem somos?</a></li>
+                    <li><a href="produtos.html">Produtos</a></li>
+                    <li><a href="contato.html">Contato</a></li>
+                </ul>
+            </nav>
+        </div>
+
+        <div class="acoes">
+            <a href="cadastro.html" class="link-acao">👤 Login</a>
+            <a href="produtos.html" class="link-acao" title="Carrinho">🤖</a>
+        </div>
+    </header>
+
+    <!-- Conteúdo Principal da Página Inicial -->
+    <main class="principal-index">
+
+        <!-- Banner Principal Destaque com o nome solicitado -->
+        <section class="banner-principal-home">
+            <img src="banner NexaTech.jpg" alt="banner NexaTech">
+        </section>
+
+        <!-- SEÇÃO: NOVIDADES -->
+        <section class="secao-vitrine-home">
+            <h2>Novidades</h2>
+            <div class="container-carrossel">
+                <button class="seta-carrossel esquerda" aria-label="Anterior">&lt;</button>
+                <div class="grid-cards-home">
+                    <article class="card-home"><img src="iphoneduo.png" alt="Smartphone novidade"></article>
+                    <article class="card-home"><img src="notebook.png" alt="Notebook novidade"></article>
+                    <article class="card-home"><img src="fone.png" alt="Fone de ouvido novidade"></article>
+                    <article class="card-home"><img src="drone.png" alt="Drone inteligente novidade"></article>
+                    <article class="card-home"><img src="smartwatch.png" alt="Smartwatch novidade"></article>
+                </div>
+                <button class="seta-carrossel direita" aria-label="Próximo">&gt;</button>
+            </div>
+        </section>
+
+        <!-- SEÇÃO: MAIS BUSCADOS -->
+        <section class="secao-vitrine-home">
+            <h2>Mais buscados</h2>
+            <div class="container-carrossel">
+                <button class="seta-carrossel esquerda" aria-label="Anterior">&lt;</button>
+                <div class="grid-cards-home">
+                    <article class="card-home"><img src="jbl.png" alt="Produto mais buscado 1"></article>
+                    <article class="card-home"><img src="alexa.png" alt="Produto mais buscado 2"></article>
+                    <article class="card-home"><img src="ps5.png" alt="Produto mais buscado 3"></article>
+                    <article class="card-home"><img src="airfryer.png" alt="Produto mais buscado 4"></article>
+                    <article class="card-home"><img src="metaoakley.png" alt="Produto mais buscado 5"></article>
+                </div>
+                <button class="seta-carrossel direita" aria-label="Próximo">&gt;</button>
+            </div>
+        </section>
+
+        <!-- SEÇÃO: OFERTAS -->
+        <section class="secao-vitrine-home">
+            <h2>Ofertas</h2>
+            <div class="container-carrossel">
+                <button class="seta-carrossel esquerda" aria-label="Anterior">&lt;</button>
+                <div class="grid-cards-home">
+                    <article class="card-home"><img src="geladeira.png" alt="Produto em oferta 1"></article>
+                    <article class="card-home"><img src="tv.png" alt="Produto em oferta 2"></article>
+                    <article class="card-home"><img src="iphoneduo.png" alt="Produto em oferta 3"></article>
+                    <article class="card-home"><img src="controle.png" alt="Produto em oferta 4"></article>
+                    <article class="card-home"><img src="aspirador.png" alt="Produto em oferta 5"></article>
+                </div>
+                <button class="seta-carrossel direita" aria-label="Próximo">&gt;</button>
+            </div>
+        </section>
+
+        <!-- SEÇÃO: AVALIAÇÕES -->
+        <section class="secao-vitrine-home">
+            <h2>AVALIAÇÕES</h2>
+            <div class="container-carrossel">
+                <button class="seta-carrossel esquerda" aria-label="Anterior">&lt;</button>
+                <div class="grid-cards-avaliacoes">
+                    <article class="card-avaliacao">
+                        <span class="icone-user">👤</span>
+                        <p class="email-usuario">Joelcio57@hotmail.com</p>
+                        <div class="estrelas">🤖🤖🤖🤖</div>
+                    </article>
+                    <article class="card-avaliacao">
+                        <span class="icone-user">👤</span>
+                        <p class="email-usuario">Aurelio77@hotmail.com</p>
+                        <div class="estrelas">🤖🤖🤖🤖🤖</div>
+                    </article>
+                    <article class="card-avaliacao">
+                        <span class="icone-user">👤</span>
+                        <p class="email-usuario">Laura27@hotmail.com</p>
+                        <div class="estrelas">🤖🤖🤖🤖🤖</div>
+                    </article>
+                    <article class="card-avaliacao">
+                        <span class="icone-user">👤</span>
+                        <p class="email-usuario">bruno7</p>
+                        <div class="estrelas">🤖🤖🤖🤖</div>
+                    </article>
+                </div>
+                <button class="seta-carrossel direita" aria-label="Próximo">&gt;</button>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Rodapé idêntico -->
+    <footer class="rodape">
+        <a>Instagram: @nexatechcampinas</a>
+        <a>Facebook: /nexatech</a>
+        <a>LinkedIn: /company/nexatech</a>
+    </footer>
+
+</body>
+</html>

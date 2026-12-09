@@ -1,0 +1,48 @@
+:root { 
+  --azul: #004AAD; 
+  --laranja: #FF6B00; 
+  --cinza: #949BA3; 
+  --gelo: #F4F6F9; 
+  --texto: #1E293B; 
+  --branco: #FFFFFF;
+  --borda: #E2E8F0;
+}
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: "Segoe UI", Arial, sans-serif; background: var(--gelo); color: var(--texto); line-height: 1.5; min-height: 100vh; display: flex; flex-direction: column; }
+a { color: inherit; text-decoration: none; }
+ul { list-style: none; }
+
+.topo { display: flex; justify-content: space-between; align-items: center; padding: 15px 30px; background: var(--branco); border-bottom: 3px solid var(--azul); flex-wrap: wrap; gap: 15px; }
+.logo { font-size: 1.4rem; font-weight: bold; color: var(--azul); }
+.centro-topo { flex: 1; max-width: 400px; }
+.busca { display: flex; background: var(--gelo); border: 1px solid var(--cinza); border-radius: 6px; overflow: hidden; width: 100%; }
+.busca input { flex: 1; border: 0; background: transparent; padding: 8px 12px; outline: none; font: inherit; }
+.busca button { border: 0; background: transparent; padding: 0 12px; cursor: pointer; }
+
+.menu ul { display: flex; gap: 25px; align-items: center; flex-wrap: wrap; }
+.menu a { font-weight: 600; font-size: 15px; padding-bottom: 4px; border-bottom: 3px solid transparent; transition: 0.2s; }
+.menu a:hover, .menu a.ativo { color: var(--azul); border-bottom-color: var(--laranja); }
+
+main { flex: 1; width: 90%; max-width: 1000px; margin: 30px auto; text-align: left; }
+h1, h2 { color: var(--azul); margin-bottom: 20px; }
+
+/* Cards e Produtos */
+.grid-prod, .grid-cards-home { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+.card-prod, .card-home { background: var(--branco); border-radius: 10px; padding: 15px; box-shadow: 0 4px 12px rgba(30,41,59,0.08); display: flex; flex-direction: column; align-items: center; justify-content: center; }
+.card-prod img, .card-home img { width: 100%; height: 160px; object-fit: cover; border-radius: 6px; margin-bottom: 10px; }
+.preco { font-weight: bold; color: var(--laranja); font-size: 1.1rem; margin-top: 10px; }
+
+/* Blocos de Texto e Formulários */
+.formulario, .bloco-sobre, .bloco-contato { background: var(--branco); padding: 30px; border-radius: 10px; box-shadow: 0 4px 12px rgba(30,41,59,0.08); }
+.formulario { display: flex; flex-direction: column; max-width: 450px; margin: 0 auto; }
+.formulario label { font-weight: 600; margin-bottom: 5px; }
+.formulario input, .formulario textarea { padding: 10px; margin-bottom: 15px; border: 1px solid var(--cinza); border-radius: 6px; font: inherit; width: 100%; }
+.formulario button { padding: 10px; background: var(--laranja); color: #fff; border: 0; border-radius: 6px; font-weight: bold; cursor: pointer; }
+.formulario button:hover { background: var(--azul); }
+
+.bloco-sobre p, .bloco-contato p { margin-bottom: 16px; text-align: justify; }
+
+/* Rodapé */
+.rodape { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 15px; padding: 20px 30px; background: var(--texto); color: #fff; border-top: 4px solid var(--laranja); font-size: 14px; margin-top: auto; }
+.rodape a:hover { color: var(--laranja); }
